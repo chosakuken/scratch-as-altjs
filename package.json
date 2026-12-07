@@ -1,0 +1,26 @@
+{
+  "name": "scratch-as-altjs",
+  "version": "1.0.0",
+  "description": "scratch を altjs 化したものです",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chosakuken/scratch-as-altjs.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/chosakuken/scratch-as-altjs/issues"
+  },
+  "homepage": "https://github.com/chosakuken/scratch-as-altjs#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
